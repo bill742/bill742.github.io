@@ -20,6 +20,9 @@ export const skillsData = [
     "Performance optimization",
     "Internationalization (i18n)",
     "RTL/LTR layouts",
+    "Responsive design",
+    "Cross-browser compatibility",
+    "SEO",
   ],
   [
     "PostgreSQL",
@@ -40,16 +43,6 @@ export const skillsData = [
     "CI/CD pipelines",
   ],
   ["WCAG Standards", "ARIA", "Accessibility Audits", "Axe-core", "Lighthouse"],
-  [
-    "Git",
-    "Figma",
-    "Responsive design",
-    "Cross-browser compatibility",
-    "SEO",
-    "ESLint",
-    "Prettier",
-    "Vercel",
-    "Cloudflare",
-  ],
+  ["Git", "Figma", "ESLint", "Prettier", "Vercel", "Cloudflare"],
   ["Claude Code", "GitHub Copilot", "OpenCode"],
 ];
