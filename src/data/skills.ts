@@ -1,9 +1,10 @@
 export const skillsHeadings = [
   "Front-end",
-  "Back-end",
+  "Back-end & APIs",
   "CMS",
-  "Testing",
-  "Other Tools",
+  "Testing & QA",
+  "Accessibility",
+  "Tools & Workflow",
   "AI",
 ];
 
@@ -16,7 +17,7 @@ export const skillsData = [
     "HTML5",
     "CSS3",
     "Tailwind CSS",
-    "performance optimization",
+    "Performance optimization",
     "Internationalization (i18n)",
     "RTL/LTR layouts",
   ],
@@ -34,19 +35,21 @@ export const skillsData = [
   [
     "Jest",
     "Playwright",
-    "unit testing",
-    "end-to-end testing",
+    "Unit testing",
+    "End-to-end testing",
     "CI/CD pipelines",
   ],
+  ["WCAG Standards", "ARIA", "Accessibility Audits", "Axe-core", "Lighthouse"],
   [
     "Git",
     "Figma",
-    "responsive design",
-    "cross-browser compatibility",
+    "Responsive design",
+    "Cross-browser compatibility",
     "SEO",
     "ESLint",
     "Prettier",
     "Vercel",
+    "Cloudflare",
   ],
   ["Claude Code", "GitHub Copilot", "OpenCode"],
 ];
