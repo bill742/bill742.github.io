@@ -17,8 +17,8 @@ const Intro = () => {
           </h1>
 
           <h2 className="animate-fade-up animate-delay-2 text-muted-foreground text-xl font-semibold opacity-0 sm:text-2xl">
-            I specialize in building modern, responsive websites and
-            applications using React, Next.js, and TypeScript.
+            I build accessible, multilingual web products with React, Next.js
+            and TypeScript, from front end to full stack.
           </h2>
 
           <ContactLink showResume={true} />
