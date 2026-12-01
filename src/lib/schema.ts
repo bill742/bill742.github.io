@@ -39,7 +39,7 @@ export const person = {
     "Web developer in Toronto with over 10 years of experience building dynamic, scalable and accessible user interfaces with React, TypeScript and Next.js.",
   // Already public as a mailto: on the page, so this exposes nothing new.
   // Drop it if you'd rather not have it machine-readable.
-  email: "mailto:hello@billdean.me",
+  email: "mailto:bill@billdean.me",
 
   hasOccupation: {
     "@type": "Occupation",
