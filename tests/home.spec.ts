@@ -30,7 +30,7 @@ test("Home page displays correct metadata", async ({ page }) => {
 
   await expect(page.locator('meta[name="description"]')).toHaveAttribute(
     "content",
-    "I'm a web developer based in Toronto, Canada. I specialize in building websites and applications using modern JavaScript with React, NextJS and TypeScript."
+    "I'm a web developer based in Toronto, Canada. I specialize in building websites and applications using modern JavaScript with React, Next.js and TypeScript."
   );
 
   await expect(page.locator('link[rel="canonical"]')).toHaveAttribute(

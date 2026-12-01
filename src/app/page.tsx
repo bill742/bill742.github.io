@@ -15,7 +15,7 @@ export const metadata: Metadata = {
     canonical: `${process.env.NEXT_PUBLIC_SITE_URL}`,
   },
   description:
-    "I'm a web developer based in Toronto, Canada. I specialize in building websites and applications using modern JavaScript with React, NextJS and TypeScript.",
+    "I'm a web developer based in Toronto, Canada. I specialize in building websites and applications using modern JavaScript with React, Next.js and TypeScript.",
 };
 
 export default function Home() {
