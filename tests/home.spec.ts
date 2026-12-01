@@ -30,7 +30,7 @@ test("Home page displays correct metadata", async ({ page }) => {
 
   await expect(page.locator('meta[name="description"]')).toHaveAttribute(
     "content",
-    "I'm a web developer based in Toronto, Canada. I specialize in building websites and applications using modern JavaScript with React, NextJS and TypeScript."
+    "I'm a web developer based in Toronto, Canada. I specialize in building websites and applications using modern JavaScript with React, Next.js and TypeScript."
   );
 
   await expect(page.locator('link[rel="canonical"]')).toHaveAttribute(
@@ -50,7 +50,7 @@ test("Intro section displays correctly", async ({ page }) => {
     "Hello! My name is Bill. A web developer based in Toronto."
   );
   await expect(subHeading).toHaveText(
-    "I specialize in building modern, responsive websites and applications using React, Next.js, and TypeScript."
+    "I build accessible, multilingual web products with React, Next.js and TypeScript, from front end to full stack."
   );
 });
 
@@ -70,7 +70,7 @@ test("Skills section displays correctly", async ({ page }) => {
 
   await mainNav(page).getByRole("button", { name: "Skills" }).click();
   await expect(page.getByRole("heading", { name: "Skills" })).toBeVisible();
-  await expect(page.locator("#skills span.skill-tag")).toHaveCount(22);
+  await expect(page.locator("#skills span.skill-tag")).toHaveCount(37);
 });
 
 test("Projects section displays correctly", async ({ page }) => {

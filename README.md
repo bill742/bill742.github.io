@@ -10,5 +10,5 @@ Built with Next.js 16, React 19, and TypeScript. Styled using Tailwind CSS v4 wi
 
 ## Contact
 
-[Send me a message](mailto:hello@billdean.me) and let me know how I can help you with your next project.
+[Send me a message](mailto:bill@billdean.me) and let me know how I can help you with your next project.
 
