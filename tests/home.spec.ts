@@ -70,7 +70,7 @@ test("Skills section displays correctly", async ({ page }) => {
 
   await mainNav(page).getByRole("button", { name: "Skills" }).click();
   await expect(page.getByRole("heading", { name: "Skills" })).toBeVisible();
-  await expect(page.locator("#skills span.skill-tag")).toHaveCount(37);
+  await expect(page.locator("#skills span.skill-tag")).toHaveCount(43);
 });
 
 test("Projects section displays correctly", async ({ page }) => {

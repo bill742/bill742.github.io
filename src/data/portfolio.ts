@@ -4,7 +4,7 @@ export const portfolioData: portfolioItemType[] = [
   {
     caseStudySlug: "nextstarter",
     content:
-      "An open-source Next.js 16 boilerplate to ship production-ready projects fast with TypeScript, Tailwind CSS v4, accessibility, testing, and developer tooling pre-configured. Also extends to a pro version with Clerk authentication, Prisma and PostgreSQL, Stripe subscriptions with webhook sync, Resend email, an admin dashboard and Sentry error tracking.",
+      "An open-source Next.js 16 boilerplate to ship production-ready projects fast with TypeScript, Tailwind CSS v4, accessibility, testing, and developer tooling pre-configured. The paid Pro edition adds Clerk authentication, Prisma and PostgreSQL, Stripe subscriptions with webhook sync, Resend email, an admin dashboard and Sentry error tracking.",
     demoLink: "https://www.nextstarter.app/",
     description: "A boilerplate for quickly starting Next.js projects",
     githubLink: "nextstarter-lite",
