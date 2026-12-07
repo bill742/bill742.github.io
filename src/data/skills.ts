@@ -42,7 +42,7 @@ export const skillsData = [
     "End-to-end testing",
     "CI/CD pipelines",
   ],
-  ["WCAG Standards", "ARIA", "Accessibility Audits", "Axe-core", "Lighthouse"],
+  ["WCAG 2.1 AA", "ARIA", "Accessibility Audits", "Axe-core", "Lighthouse"],
   ["Git", "Figma", "ESLint", "Prettier", "Vercel", "Cloudflare"],
   ["Claude Code", "GitHub Copilot", "OpenCode"],
 ];
